@@ -1,8 +1,20 @@
 [Desktop Entry]
 Type=Application
 Name=Relógio
-Comment=Relógio, alarmes, cronômetro e timer
+Name[pt_BR]=Relógio
+Name[pt]=Relógio
+Name[en]=Clock
+Name[es]=Reloj
+Name[zh_CN]=时钟
+Name[it]=Orologio
+GenericName=Alarmes, timer e foco
+Comment=Alarmes, relógio mundial, timer, cronômetro, foco, sono e ações que o computador faz sozinho, com a Iryn
 Exec=/usr/bin/lavyn2-relogio
+TryExec=/usr/bin/lavyn2-relogio
 Icon=org.lavyn.Relogio
+Terminal=false
 Categories=Utility;Clock;
-StartupWMClass=lavyn2-relogio
+Keywords=relógio;relogio;hora;alarme;despertador;timer;temporizador;cronômetro;cronometro;foco;pomodoro;sono;desligar;agendar;mundo;fuso;
+StartupNotify=true
+StartupWMClass=org.lavyn.Relogio
+X-GNOME-UsesNotifications=true

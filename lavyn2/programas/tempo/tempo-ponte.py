@@ -11,6 +11,8 @@ import sys
 
 BASE = os.environ.get('LAVYN_APPS', '/usr/lib/lavyn')
 sys.path[:0] = [os.path.join(BASE, 'calendario'), BASE]
+# fora do Lavyn OS (pacote do repositório lavyn-os/apt) as partes do Calendário ficam em /usr/lib/lavyn2/py
+sys.path += ['/usr/lib/lavyn2/py/calendario', '/usr/lib/lavyn2/py']
 import tempo  # noqa: E402
 
 

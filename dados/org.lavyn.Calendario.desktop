@@ -1,8 +1,21 @@
 [Desktop Entry]
 Type=Application
 Name=Calendário
-Comment=Agenda, feriados e lembretes
+Name[pt_BR]=Calendário
+Name[pt]=Calendário
+Name[en]=Calendar
+Name[es]=Calendario
+Name[zh_CN]=日历
+Name[it]=Calendario
+GenericName=Calendário e tempo
+Comment=Compromissos, feriados do seu estado, anotações do dia, contatos e o tempo, com a ajuda da Iryn
 Exec=/usr/bin/lavyn2-calendario
+TryExec=/usr/bin/lavyn2-calendario
 Icon=org.lavyn.Calendario
-Categories=Office;Calendar;
-StartupWMClass=lavyn2-calendario
+Terminal=false
+Categories=Office;Calendar;Utility;
+Keywords=calendário;calendario;agenda;compromisso;evento;feriado;aniversário;tempo;clima;previsão;temperatura;
+MimeType=text/calendar;x-scheme-handler/webcal;
+StartupNotify=true
+StartupWMClass=org.lavyn.Calendario
+X-GNOME-UsesNotifications=true

@@ -29,9 +29,14 @@ sudo sh instalar.sh
 
 Para testar sem instalar: `LAVYN2_PROGRAMAS=$PWD/lavyn2/programas LAVYN_APPS=$PWD/lavyn ./obra/lavyn2-calculadora`
 
+## Instalar pelo repositório (recebe as atualizações)
+
+No Lavyn OS as atualizações chegam pela Vitryn. Em outro Debian 13, veja o [repositório de pacotes](https://github.com/lavyn-os/apt).
+O que mudou em cada versão fica em [mudancas.json](mudancas.json).
+
 ## Encontrou um defeito?
 
-Abra um [aviso (issue)](../../issues) dizendo o seu sistema, o programa e o que aconteceu. Um print ajuda muito.
+Abra um [aviso (issue)](../../issues) com o nome do programa no título, o seu sistema e o que aconteceu. Um print ajuda muito.
 
 ## Apoie
 

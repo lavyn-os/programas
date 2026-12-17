@@ -1,0 +1,44 @@
+{
+ "calculadora": [
+  {
+   "versao": "1.0.0",
+   "data": "17/12/2026",
+   "texto": "Primeira versão pública"
+  }
+ ],
+ "investimentos": [
+  {
+   "versao": "1.0.0",
+   "data": "17/12/2026",
+   "texto": "Primeira versão pública"
+  }
+ ],
+ "viagens": [
+  {
+   "versao": "1.0.0",
+   "data": "17/12/2026",
+   "texto": "Primeira versão pública"
+  }
+ ],
+ "relogio": [
+  {
+   "versao": "1.0.0",
+   "data": "17/12/2026",
+   "texto": "Primeira versão pública"
+  }
+ ],
+ "tempo": [
+  {
+   "versao": "1.0.0",
+   "data": "17/12/2026",
+   "texto": "Primeira versão pública"
+  }
+ ],
+ "calendario": [
+  {
+   "versao": "1.0.0",
+   "data": "17/12/2026",
+   "texto": "Primeira versão pública"
+  }
+ ]
+}

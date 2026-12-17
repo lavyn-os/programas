@@ -1,8 +1,12 @@
 [Desktop Entry]
 Type=Application
 Name=Investimentos
-Comment=Simulações de investimentos e juros
+Comment=Indicadores do Banco Central, simuladores e a sua carteira anotada (só informa)
 Exec=/usr/bin/lavyn2-investimentos
+TryExec=/usr/bin/lavyn2-investimentos
 Icon=org.lavyn.Investimentos
+Terminal=false
 Categories=Office;Finance;
-StartupWMClass=lavyn2-investimentos
+Keywords=selic;cdi;ipca;dólar;euro;poupança;cdb;tesouro;juros;
+StartupNotify=true
+StartupWMClass=org.lavyn.Investimentos

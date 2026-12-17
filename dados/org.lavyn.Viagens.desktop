@@ -1,8 +1,12 @@
 [Desktop Entry]
 Type=Application
 Name=Viagens
-Comment=Planeje viagens, roteiros e gastos
-Exec=/usr/bin/lavyn2-viagens
+GenericName=Planejador de viagens
+Comment=Roteiro, malas, reservas anotadas, orçamento e clima do destino, tudo no seu computador
+Exec=/usr/bin/lavyn2-viagens %U
+TryExec=/usr/bin/lavyn2-viagens
 Icon=org.lavyn.Viagens
+Terminal=false
 Categories=Utility;
-StartupWMClass=lavyn2-viagens
+Keywords=viagem;viagens;roteiro;mala;malas;reserva;voo;orçamento;clima;férias;
+StartupWMClass=org.lavyn.Viagens

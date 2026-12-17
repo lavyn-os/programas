@@ -1,8 +1,17 @@
 [Desktop Entry]
 Type=Application
 Name=Tempo
-Comment=Previsão do tempo da sua cidade
+Name[pt_BR]=Tempo
+Name[pt]=Tempo
+Name[en]=Weather
+Name[es]=Tiempo
+Name[zh_CN]=天气
+Name[it]=Meteo
+Comment=Consulte a previsão do tempo
 Exec=/usr/bin/lavyn2-tempo
+TryExec=/usr/bin/lavyn2-tempo
 Icon=org.lavyn.Tempo
+Terminal=false
 Categories=Utility;
-StartupWMClass=lavyn2-tempo
+StartupNotify=true
+StartupWMClass=org.lavyn.Tempo
