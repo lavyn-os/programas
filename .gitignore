@@ -1,0 +1,4 @@
+obra/
+*.qmlls.ini
+.qmlls.ini
+__pycache__/

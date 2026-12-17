@@ -1,0 +1,3 @@
+# no programa vai só a folha montada (ferramentas/realistas/folhas-de-webp.py)
+*.webp
+*-[0-9][0-9][0-9][0-9].png

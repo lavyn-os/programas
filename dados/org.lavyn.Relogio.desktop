@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Relógio
+Comment=Relógio, alarmes, cronômetro e timer
+Exec=/usr/bin/lavyn2-relogio
+Icon=org.lavyn.Relogio
+Categories=Utility;Clock;
+StartupWMClass=lavyn2-relogio

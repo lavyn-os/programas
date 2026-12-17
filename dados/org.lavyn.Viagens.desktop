@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Viagens
+Comment=Planeje viagens, roteiros e gastos
+Exec=/usr/bin/lavyn2-viagens
+Icon=org.lavyn.Viagens
+Categories=Utility;
+StartupWMClass=lavyn2-viagens

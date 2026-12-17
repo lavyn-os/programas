@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48"><defs><radialGradient id="amb" cx="24" cy="24.6" r="23.4" gradientUnits="userSpaceOnUse"><stop offset=".9" stop-color="#000" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient><radialGradient id="chave" cx="24" cy="25" r="22.4" gradientUnits="userSpaceOnUse"><stop offset=".93" stop-color="#000" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient></defs><circle cx="24" cy="24.6" r="23.4" fill="url(#amb)"/><circle cx="24" cy="25" r="22.4" fill="url(#chave)"/><circle cx="24" cy="23.4" r="22.2" fill="#fff"/><g transform="translate(24 23.4) scale(.92) translate(-24 -24)"><g transform="translate(-0.13 -0.13) scale(0.12568)"><defs>
+<mask id="calendario-recorte" maskUnits="userSpaceOnUse" x="0" y="0" width="384" height="384"><rect width="384" height="384" fill="#fff"/><circle cx="289.5" cy="92" r="35.5" fill="#000"/></mask>
+<mask id="calendario-forma" maskUnits="userSpaceOnUse" x="-100000" y="-100000" width="200000" height="200000"><rect x="71" y="83" width="230.5" height="231" rx="40" fill="#fff"/></mask>
+<linearGradient id="calendario-moldura" x1="71" y1="150" x2="301" y2="314" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffbd30"/><stop offset=".5" stop-color="#fdb52a"/><stop offset="1" stop-color="#fdab22"/></linearGradient>
+<linearGradient id="calendario-topo" x1="0" y1="83" x2="0" y2="151" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb12a"/><stop offset="1" stop-color="#fe8a05"/></linearGradient>
+<linearGradient id="calendario-folha" x1="0" y1="151" x2="0" y2="291" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#fefaf0"/><stop offset="1" stop-color="#fff0d2"/></linearGradient>
+<linearGradient id="calendario-sombra" x1="0" y1="151" x2="0" y2="159" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#c8781a" stop-opacity=".4"/><stop offset=".25" stop-color="#c8781a" stop-opacity=".18"/><stop offset="1" stop-color="#c8781a" stop-opacity="0"/></linearGradient>
+<linearGradient id="calendario-bola" x1="0" y1="69" x2="0" y2="115" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fb7d4c"/><stop offset="1" stop-color="#fe4124"/></linearGradient>
+<linearGradient id="calendario-num" x1="0" y1="180" x2="0" y2="266" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fa8912"/><stop offset="1" stop-color="#f9850d"/></linearGradient>
+</defs>
+<g mask="url(#calendario-recorte)">
+<g mask="url(#calendario-forma)">
+<rect x="71" y="83" width="230.5" height="231" fill="url(#calendario-moldura)"/>
+<rect x="71" y="83" width="230.5" height="68" fill="url(#calendario-topo)"/>
+<path d="M90.5 151 H281.5 V271 A20 20 0 0 1 261.5 291 H110.5 A20 20 0 0 1 90.5 271 Z" fill="url(#calendario-folha)"/>
+<rect x="90.5" y="151" width="191" height="8" fill="url(#calendario-sombra)"/>
+</g>
+</g>
+<circle cx="289.5" cy="92" r="23.5" fill="url(#calendario-bola)"/>
+<g fill="none" stroke="url(#calendario-num)" stroke-width="13.5" stroke-linecap="butt" stroke-linejoin="miter">
+<path d="M130.5 202 C133 191 141 186 151 186 C161 186 169 193 169 203 C169 211 165 216 159 223 L128 258.5 H178.5"/>
+<path d="M227 180 L198.93 227.16 A22 21.25 0 0 0 237.07 248.34 A22 21.25 0 0 0 198.93 227.16"/>
+</g>
+</g></g></svg>

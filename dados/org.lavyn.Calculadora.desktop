@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Calculadora
+Comment=Contas simples, científica e conversão
+Exec=/usr/bin/lavyn2-calculadora
+Icon=org.lavyn.Calculadora
+Categories=Utility;Calculator;
+StartupWMClass=lavyn2-calculadora

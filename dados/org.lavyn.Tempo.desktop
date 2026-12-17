@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Tempo
+Comment=Previsão do tempo da sua cidade
+Exec=/usr/bin/lavyn2-tempo
+Icon=org.lavyn.Tempo
+Categories=Utility;
+StartupWMClass=lavyn2-tempo

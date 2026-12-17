@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Investimentos
+Comment=Simulações de investimentos e juros
+Exec=/usr/bin/lavyn2-investimentos
+Icon=org.lavyn.Investimentos
+Categories=Office;Finance;
+StartupWMClass=lavyn2-investimentos

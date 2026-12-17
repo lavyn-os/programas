@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-FileCopyrightText: 2026 Os autores do Lavyn OS -->
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
+ "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<!-- Deixa quem está sentado no computador (sessão ativa e local) programar o despertar do Relógio sem senha.
+     Vale SÓ para o ajudante /usr/lib/lavyn/relogio/lavyn-acordar-pc, que só aceita um horário. -->
+<policyconfig>
+  <vendor>Lavyn OS</vendor>
+  <action id="org.lavyn.relogio.acordar">
+    <description>Acordar o computador para um alarme</description>
+    <message>O Relógio quer programar o computador para ligar na hora do alarme</message>
+    <defaults>
+      <allow_any>no</allow_any>
+      <allow_inactive>no</allow_inactive>
+      <allow_active>yes</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/lib/lavyn/relogio/lavyn-acordar-pc</annotate>
+  </action>
+</policyconfig>

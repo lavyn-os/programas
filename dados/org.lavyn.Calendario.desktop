@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Calendário
+Comment=Agenda, feriados e lembretes
+Exec=/usr/bin/lavyn2-calendario
+Icon=org.lavyn.Calendario
+Categories=Office;Calendar;
+StartupWMClass=lavyn2-calendario

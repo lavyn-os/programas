@@ -1,0 +1,22 @@
+#!/bin/bash
+# SPDX-FileCopyrightText: 2026 Os autores do Lavyn OS
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Ajudante do Relógio (roda como root pelo pkexec): programa o relógio da placa-mãe para LIGAR o computador
+# da suspensão num horário. Só aceita UMA coisa: um horário em segundos desde 1970 (entre 30 s e 8 dias à frente)
+# ou a palavra "limpar". Nada mais é lido nem escrito além de /sys/class/rtc/rtc0/wakealarm.
+set -eu
+PATH=/usr/sbin:/usr/bin:/sbin:/bin
+ALVO=/sys/class/rtc/rtc0/wakealarm
+[ "$#" -eq 1 ] || { echo "uso: lavyn-acordar-pc <segundos-desde-1970|limpar>" >&2; exit 2; }
+[ -w "$ALVO" ] || { echo "este computador não tem relógio que acorda (rtc0)" >&2; exit 3; }
+if [ "$1" = "limpar" ]; then
+    echo 0 > "$ALVO"
+    exit 0
+fi
+[[ "$1" =~ ^[0-9]{9,11}$ ]] || { echo "horário inválido" >&2; exit 2; }
+agora=$(date +%s)
+if [ "$1" -lt $((agora + 30)) ] || [ "$1" -gt $((agora + 8 * 86400)) ]; then
+    echo "horário fora do limite (30 s a 8 dias)" >&2; exit 2
+fi
+echo 0 > "$ALVO"            # o kernel só aceita um horário novo depois de limpar o anterior
+echo "$1" > "$ALVO"
