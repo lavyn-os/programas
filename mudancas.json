@@ -1,6 +1,11 @@
 {
  "calculadora": [
   {
+   "versao": "1.0.1",
+   "data": "17/12/2026",
+   "texto": "Versão de teste: confere que as atualizações chegam pela Vitryn (sem mudança no programa)"
+  },
+  {
    "versao": "1.0.0",
    "data": "17/12/2026",
    "texto": "Primeira versão pública"
