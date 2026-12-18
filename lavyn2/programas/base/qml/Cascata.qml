@@ -58,5 +58,9 @@ QtObject {
         function onVisibleChanged() { if (k.alvo.visible) k._rodar() }
     }
     // depois de tudo montado (a ordem do item e o pai, no caso de um Repeater, já estão certos)
-    Component.onCompleted: Qt.callLater(function () { if (k.alvo && (!k.aoAparecer || k.alvo.visible)) k._rodar() })
+    // 18/12: a página pode ser destruída antes do atraso (troca rápida de página): confere se a cascata ainda existe
+    Component.onCompleted: Qt.callLater(function () {
+        if (!k || typeof k._rodar !== "function") return
+        if (k.alvo && (!k.aoAparecer || k.alvo.visible)) k._rodar()
+    })
 }

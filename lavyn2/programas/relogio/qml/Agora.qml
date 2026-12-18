@@ -98,7 +98,7 @@ Rolagem {
                 Row {
                     x: 18; anchors.verticalCenter: parent.verticalCenter; anchors.verticalCenterOffset: cardFaixa.modelData.timer ? -3 : 0
                     spacing: 8; width: parent.width - hora.width - 48
-                    Rectangle { visible: cardFaixa.modelData.timer; anchors.verticalCenter: parent.verticalCenter
+                    Rectangle { visible: !!cardFaixa.modelData.timer; anchors.verticalCenter: parent.verticalCenter
                                 width: 8; height: 8; radius: 4; color: Tema.pri }
                     Text { anchors.verticalCenter: parent.verticalCenter
                            width: parent.width - (cardFaixa.modelData.timer ? 16 : 0); elide: Text.ElideRight
@@ -109,7 +109,7 @@ Rolagem {
                        text: { Dados.tique; return cardFaixa.modelData.timer ? Dados.fmtDur(faixaMundo.timer ? faixaMundo.timer.fim - Dados.agora() : 0) : Dados.horaEm(cardFaixa.modelData.tz) }
                        color: cardFaixa.modelData.timer ? Tema.pri : Tema.texto; font.pixelSize: 26; font.features: { "tnum": 1 } }
                 Rectangle {
-                    visible: cardFaixa.modelData.timer
+                    visible: !!cardFaixa.modelData.timer
                     x: 18; anchors.bottom: parent.bottom; anchors.bottomMargin: 8
                     width: parent.width - 36; height: 4; radius: 2; color: Kit.trilho
                     Rectangle { height: 4; radius: 2; color: Tema.pri; width: parent.width * cardFaixa.progTimer }

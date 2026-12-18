@@ -97,29 +97,42 @@ Item {
     Loader {
         id: carregaDica
         active: b.temDica
-        z: 1000
+        // 18/12 (criador: "a legenda que fica atrás escondida na janela"): a bolha sai de dentro do botão e vai para a
+        // camada de cima da janela — antes, o z só valia entre os vizinhos do botão, e a barra de título, cartões
+        // desenhados depois e áreas com recorte cobriam ou cortavam a legenda
+        parent: b.Window.contentItem ? b.Window.contentItem : b
+        z: 100000
+        visible: b.visible && b.opacity > 0.01   // fora do botão, ela some sozinha quando o botão some (troca de página)
+        property real _bx: 0
+        property real _by: 0
         // 17/12 (criador: a legenda do Fechar ficava atrás, cortada na borda da janela): centrada no botão, mas sem
         // passar dos lados da janela — perto da borda ela desliza para dentro
         property real _dx: 0
-        x: (b.width - width) / 2 + _dx
+        x: _bx + (b.width - width) / 2 + _dx
         // 11/12 (criador: faixa preta ao passar no ícone de pesquisa): a bolha em cima era cortada pela área que
         // recorta o conteúdo e só sobrava a borda de baixo, preta; perto do topo da janela ela abre embaixo do botão
         property bool _embaixo: false
-        Connections { target: area; function onContainsMouseChanged() { if (area.containsMouse) {
+        Component.onCompleted: if (Kit.dicasTeste) Qt.callLater(posicionar)
+        function posicionar() {
+            if (!b || !b.Window.window) return
+            const pos = carregaDica.parent === b ? Qt.point(0, 0) : b.mapToItem(carregaDica.parent, 0, 0)
+            carregaDica._bx = pos.x; carregaDica._by = pos.y
             let p = b.parent, perto = b.mapToItem(null, 0, 0).y < 90
             while (p && !perto) { if (p.clip && b.mapToItem(p, 0, 0).y < 40) perto = true; p = p.parent }
             carregaDica._embaixo = perto
-            const jw = b.Window.window ? b.Window.window.width : 0, lw = carregaDica.width
+            const jw = b.Window.window.width, lw = carregaDica.width
             if (jw > 0 && lw > 0) {
                 const esq = b.mapToItem(null, 0, 0).x + (b.width - lw) / 2
                 carregaDica._dx = Math.max(12, Math.min(jw - lw - 12, esq)) - esq
-            } } } }
-        y: _embaixo ? b.height + 6 : -height - 6
+            }
+        }
+        Connections { target: area; function onContainsMouseChanged() { if (area.containsMouse) carregaDica.posicionar() } }
+        y: _by + (_embaixo ? b.height + 6 : -height - 6)
         sourceComponent: Rectangle {
             id: bolhaDica
             Timer { id: esperaDica; interval: 700; running: area.containsMouse && !area.pressed }
             visible: opacity > 0.01
-            opacity: esperaDica.running || !area.containsMouse || area.pressed ? 0 : 1
+            opacity: Kit.dicasTeste ? 1 : (esperaDica.running || !area.containsMouse || area.pressed ? 0 : 1)
             Behavior on opacity { OpacityAnimator { duration: Curvas.tRapido } }
             width: Math.min(rotDica.implicitWidth + 20, 320); height: rotDica.implicitHeight + 10; radius: Math.min(Kit.m.dica, height / 2)
             color: Tema.escuro ? Tema.claro : Tema.texto

@@ -28,7 +28,7 @@ Column {
         id: faixa
         width: parent.width
         readonly property bool largo: width >= 640
-        height: largo ? 236 : rotaVazia.height + textoFaixa.implicitHeight + 56
+        height: largo ? 236 : 150 + textoFaixa.implicitHeight + 56   // 150 = a rota no estreito (sem ler rotaVazia.height: laço)
         radius: Kit.raioCartao
         color: Kit.misturar(Kit.cartao, Tema.pri, Tema.escuro ? 0.12 : 0.07)
         clip: true

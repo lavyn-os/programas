@@ -1,6 +1,11 @@
 {
  "calculadora": [
   {
+   "versao": "1.0.2",
+   "data": "18/12/2026",
+   "texto": "A dica dos botões fica por cima de tudo e não passa das bordas da janela"
+  },
+  {
    "versao": "1.0.1",
    "data": "17/12/2026",
    "texto": "Versão de teste: confere que as atualizações chegam pela Vitryn (sem mudança no programa)"
@@ -13,12 +18,22 @@
  ],
  "investimentos": [
   {
+   "versao": "1.0.2",
+   "data": "18/12/2026",
+   "texto": "A dica dos botões fica por cima de tudo e não passa das bordas da janela"
+  },
+  {
    "versao": "1.0.0",
    "data": "17/12/2026",
    "texto": "Primeira versão pública"
   }
  ],
  "viagens": [
+  {
+   "versao": "1.0.2",
+   "data": "18/12/2026",
+   "texto": "A dica dos botões fica por cima de tudo; a faixa \"Nenhuma viagem marcada\" não fica mais recalculando o tamanho"
+  },
   {
    "versao": "1.0.0",
    "data": "17/12/2026",
@@ -27,6 +42,11 @@
  ],
  "relogio": [
   {
+   "versao": "1.0.2",
+   "data": "18/12/2026",
+   "texto": "A dica dos botões fica por cima de tudo; corrigido um erro nas cidades sem cronômetro"
+  },
+  {
    "versao": "1.0.0",
    "data": "17/12/2026",
    "texto": "Primeira versão pública"
@@ -34,12 +54,22 @@
  ],
  "tempo": [
   {
+   "versao": "1.0.2",
+   "data": "18/12/2026",
+   "texto": "A dica dos botões fica por cima de tudo e não passa das bordas da janela"
+  },
+  {
    "versao": "1.0.0",
    "data": "17/12/2026",
    "texto": "Primeira versão pública"
   }
  ],
  "calendario": [
+  {
+   "versao": "1.0.2",
+   "data": "18/12/2026",
+   "texto": "A dica dos botões fica por cima de tudo e não passa das bordas da janela"
+  },
   {
    "versao": "1.0.0",
    "data": "17/12/2026",

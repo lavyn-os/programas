@@ -118,6 +118,7 @@ QtObject {
     // continua na lateral, no escolhido e no botão principal; cartões, círculos de atalho, chips e categorias ganham uma
     // família de acentos (estilo M3 Expressive). Regra: CLARO = tons saturados e vibrantes (contêiner forte, letra
     // escura); ESCURO = os mesmos matizes suaves (pouca saturação, contêiner calmo e letra clara pastel).
+    readonly property bool dicasTeste: Ponte.ambiente("LAVYN_DICAS_TESTE") === "1"   // fotos: todas as dicas visíveis (18/12)
     readonly property bool coresVariadas: Ponte.ambiente("LAVYN_CORES_VARIADAS") !== "0"   // padrão desde 10/12 (aprovado); =0 desliga para teste
     readonly property var familiaApoio: ["azul", "laranja", "verde", "rosa", "lilas", "amarelo", "ciano"]
     function corApoioNome(nome) {
